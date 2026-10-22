@@ -77,6 +77,44 @@
   },
   {
     "count": 1,
+    "name": "Paintballer",
+    "category": [
+      "Towers",
+      "Starter Towers",
+      "Offense"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "Demoman",
+    "category": [
+      "Towers",
+      "Starter Towers",
+      "Offense"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "Golden Demoman",
+    "category": [
+      "Golden Perks"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "Boomerang",
+    "category": [
+      "Towers",
+      "Starter Towers",
+      "Defense"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
     "name": "Slime Trooper",
     "category": [
       "Towers",
@@ -105,46 +143,6 @@
   },
   {
     "count": 1,
-    "name": "Paintballer",
-    "category": [
-      "Towers",
-      "Starter Towers",
-      "Offense"
-    ],
-    "useful": true
-  },
-  {
-    "count": 1,
-    "name": "Demoman",
-    "category": [
-      "Towers",
-      "Starter Towers",
-      "Offense"
-    ],
-    "useful": true
-  },
-  {
-    "count": 1,
-    "name": "Hunter",
-    "category": [
-      "Towers",
-      "Intermediate Towers",
-      "Offense"
-    ],
-    "useful": true
-  },
-  {
-    "count": 1,
-    "name": "Militant",
-    "category": [
-      "Towers",
-      "Intermediate Towers",
-      "Offense"
-    ],
-    "useful": true
-  },
-  {
-    "count": 1,
     "name": "Crook Boss",
     "category": [
       "Towers",
@@ -156,24 +154,6 @@
   {
     "count": 1,
     "name": "Golden Crook Boss",
-    "category": [
-      "Golden Perks"
-    ],
-    "useful": true
-  },
-  {
-    "count": 1,
-    "name": "Pyromancer",
-    "category": [
-      "Towers",
-      "Intermediate Towers",
-      "Offense"
-    ],
-    "useful": true
-  },
-  {
-    "count": 1,
-    "name": "Golden Pyromancer",
     "category": [
       "Golden Perks"
     ],
@@ -201,11 +181,49 @@
   },
   {
     "count": 1,
+    "name": "Militant",
+    "category": [
+      "Towers",
+      "Intermediate Towers",
+      "Offense"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
     "name": "Shotgunner",
     "category": [
       "Towers",
       "Starter Towers",
       "Offense"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "Hunter",
+    "category": [
+      "Towers",
+      "Intermediate Towers",
+      "Offense"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "Pyromancer",
+    "category": [
+      "Towers",
+      "Intermediate Towers",
+      "Offense"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "Golden Pyromancer",
+    "category": [
+      "Golden Perks"
     ],
     "useful": true
   },
@@ -221,16 +239,6 @@
   },
   {
     "count": 1,
-    "name": "Medic",
-    "category": [
-      "Towers",
-      "Intermediate Towers",
-      "Support"
-    ],
-    "useful": true
-  },
-  {
-    "count": 1,
     "name": "Farm",
     "category": [
       "Towers",
@@ -241,7 +249,17 @@
   },
   {
     "count": 1,
-    "name": "Trapper",
+    "name": "Medic",
+    "category": [
+      "Towers",
+      "Intermediate Towers",
+      "Support"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "Electroshocker",
     "category": [
       "Towers",
       "Intermediate Towers",
@@ -261,6 +279,26 @@
   },
   {
     "count": 1,
+    "name": "Trapper",
+    "category": [
+      "Towers",
+      "Intermediate Towers",
+      "Defense"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "Pulse Trooper",
+    "category": [
+      "Towers",
+      "Intermediate Towers",
+      "Defense"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
     "name": "Military Base",
     "category": [
       "Towers",
@@ -271,57 +309,11 @@
   },
   {
     "count": 1,
-    "name": "Cowboy",
-    "category": [
-      "Towers",
-      "Advanced Towers",
-      "Offense"
-    ],
-    "useful": true
-  },
-  {
-    "count": 1,
-    "name": "Golden Cowboy",
-    "category": [
-      "Golden Perks"
-    ],
-    "useful": true
-  },
-  {
-    "count": 1,
-    "name": "Minigunner",
-    "category": [
-      "Towers",
-      "Advanced Towers",
-      "Offense"
-    ],
-    "useful": true
-  },
-  {
-    "count": 1,
-    "name": "Golden Minigunner",
-    "category": [
-      "Golden Perks"
-    ],
-    "useful": true
-  },
-    {
-    "count": 1,
-    "name": "Tesla",
+    "name": "Mercenary Base",
     "category": [
       "Towers",
       "Advanced Towers",
       "Defense"
-    ],
-    "useful": true
-  },
-  {
-    "count": 1,
-    "name": "Saboteur",
-    "category": [
-      "Towers",
-      "Advanced Towers",
-      "Offense"
     ],
     "useful": true
   },
@@ -347,21 +339,29 @@
   },
   {
     "count": 1,
-    "name": "Mercenary Base",
+    "name": "Commander",
     "category": [
       "Towers",
       "Advanced Towers",
-      "Defense"
+      "Support"
     ],
     "useful": true
   },
   {
     "count": 1,
-    "name": "Electroshocker",
+    "name": "Cowboy",
     "category": [
       "Towers",
-      "Intermediate Towers",
-      "Defense"
+      "Advanced Towers",
+      "Offense"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "Golden Cowboy",
+    "category": [
+      "Golden Perks"
     ],
     "useful": true
   },
@@ -377,7 +377,7 @@
   },
   {
     "count": 1,
-    "name": "Commander",
+    "name": "DJ Booth",
     "category": [
       "Towers",
       "Advanced Towers",
@@ -387,11 +387,39 @@
   },
   {
     "count": 1,
-    "name": "DJ Booth",
+    "name": "Tesla",
     "category": [
       "Towers",
       "Advanced Towers",
-      "Support"
+      "Defense"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "Saboteur",
+    "category": [
+      "Towers",
+      "Advanced Towers",
+      "Offense"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "Minigunner",
+    "category": [
+      "Towers",
+      "Advanced Towers",
+      "Offense"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "Golden Minigunner",
+    "category": [
+      "Golden Perks"
     ],
     "useful": true
   },
@@ -477,17 +505,7 @@
   },
   {
     "count": 1,
-    "name": "Operator (0-4)",
-    "category": [
-      "Towers",
-      "Evolved Towers",
-      "Offense"
-    ],
-    "useful": true
-  },
-  {
-    "count": 1,
-    "name": "Operator (5-6)",
+    "name": "Operator",
     "category": [
       "Towers",
       "Evolved Towers",
@@ -502,6 +520,58 @@
       "Towers",
       "Evolved Towers",
       "Offense"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "Enforcer (0-4)",
+    "category": [
+      "Towers",
+      "Evolved Towers",
+      "Offense"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "Enforcer (5A-7A)",
+    "category": [
+      "Evolved Towers"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "Enforcer (5B-7B)",
+    "category": [
+      "Evolved Towers"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "Kingpin (0-3)",
+    "category": [
+      "Towers",
+      "Evolved Towers",
+      "Offense"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "Kingpin (4A-6A)",
+    "category": [
+      "Evolved Towers"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "Kingpin (4B-6B)",
+    "category": [
+      "Evolved Towers"
     ],
     "useful": true
   },
