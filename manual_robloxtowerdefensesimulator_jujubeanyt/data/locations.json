@@ -652,7 +652,26 @@
   },
   {
     "region": "Frost",
-    "name": "Snow Minion",
+    "name": "Yeti",
+    "category": [
+      "Miniboss",
+      "Frost mode"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Frost Invader",
+    "region": "Frost",
+    "category": [
+      "Miniboss",
+      "Frost mode"
+    ],
+    "requires": ""
+  },
+  },
+   {
+    "name": "Blizzard Wizard",
+    "region": "Frost",
     "category": [
       "Miniboss",
       "Frost mode"
@@ -668,17 +687,8 @@
     ],
     "requires": ""
   },
-   {
-    "name": "Frost Acolyte",
-    "region": "Frost",
-    "category": [
-      "Miniboss",
-      "Frost mode"
-    ],
-    "requires": ""
-  },
   {
-    "name": "Frost Invader",
+    "name": "Frost Ravager",
     "region": "Frost",
     "category": [
       "Miniboss",
@@ -696,7 +706,16 @@
     "requires": ""
   },
   {
-    "name": "Frost Ravager",
+    "name": "Frost Necromancer",
+    "region": "Frost",
+    "category": [
+      "Miniboss",
+      "Frost mode"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Frost Champion",
     "region": "Frost",
     "category": [
       "Miniboss",
