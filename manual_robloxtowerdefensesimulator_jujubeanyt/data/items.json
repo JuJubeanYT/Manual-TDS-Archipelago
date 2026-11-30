@@ -502,6 +502,16 @@
       "Support"
     ],
     "useful": true
+  }, 
+  {
+    "count": 1,
+    "name": "Time Dilator",
+    "category": [
+      "Towers",
+      "Hardcore Towers",
+      "Support"
+    ],
+    "useful": true
   },
   {
     "count": 1,
@@ -586,6 +596,32 @@
   {
     "count": 1,
     "name": "Juggernaut (4B-7B)",
+    "category": [
+      "Evolved Towers"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "Mecha Base (0-3)",
+    "category": [
+      "Towers",
+      "Evolved Towers",
+      "Defense"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "Mecha Base (4A-6A)",
+    "category": [
+      "Evolved Towers"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "Mecha Base (4B-6B)",
     "category": [
       "Evolved Towers"
     ],
